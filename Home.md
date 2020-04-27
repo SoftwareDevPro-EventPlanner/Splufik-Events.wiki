@@ -1,10 +1,13 @@
+ISSUE TO RESOLVE:
+- Creating user stories, personal
+TARGET GROUP: 
+For all age groups.
 
-
-Task 2:
-ISSUE TO RESOLVE
-TARGET GROUP
-PURPOSE
+PURPOSE:
+To reduce the hassles and worries of having an event.
+ 
 PLANNING PROCESS
+
 SCHEDULE
 TECHNOLOGY STACK
 DOCUMENTATION
